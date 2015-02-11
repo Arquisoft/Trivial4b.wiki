@@ -2,7 +2,7 @@
 
 ## Asistentes
 
-sergius02, joaquingm, pedromenendez93, sergiorodriguez7m, asgnmmo, angelasuarez, alperi89
+sergius02, joaquingm, pedromenendez93, sergiorodriguez7, asgnmmo, angelasuarez, alperi89
 
 ## Autor: labra
 
