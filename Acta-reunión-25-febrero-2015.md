@@ -17,4 +17,4 @@ La base de datos de momento solo en MongoDB
 Cambiar diagrama de clases
 
 ## Extras
-La tarea (documentación) debe ser subida al campus virtual por Alperi
+La tarea (documentación) debe ser subida al campus virtual por alperi89
