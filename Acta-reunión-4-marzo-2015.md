@@ -1,4 +1,4 @@
-Asistentes:
+**## Asistentes:**
 
 sergius02, joaquingm, pedromenendez93, sergiorodriguez7, asgnmmo, angelasuarez, natalianegri, alperi89
 
