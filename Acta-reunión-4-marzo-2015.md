@@ -5,7 +5,7 @@
 sergius02, joaquingm, pedromenendez93, sergiorodriguez7, asgnmmo, angelasuarez, natalianegri, alperi89
 
 ## Autor: 
-Sergiorodriguez78
+sergiorodriguez7
 
 ## Descripción:
 
