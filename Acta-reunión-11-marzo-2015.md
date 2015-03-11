@@ -13,5 +13,5 @@ Sergiorodriguez78
 * En la segunda parte de la clase se realiza una reunión de equipo.
 
 ## Acuerdos tomados:
-
+Se acuerdan los siguientes puntos a tratar, y lo que debería estar hecho para la próxima semana.
 
