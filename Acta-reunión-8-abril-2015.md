@@ -2,7 +2,7 @@
 
 ## Asistentes:
 
-sergius02, joaquingm, sergiorodriguez7, asgnmmo, angelasuarez, NataliaNegri
+sergius02, joaquingm, sergiorodriguez7, asgnmmo, angelasuarez, NataliaNegri, alperi89, pedromenendez93
 
 ## Autor: 
 joaquingm
